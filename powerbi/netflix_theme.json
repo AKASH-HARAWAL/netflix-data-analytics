@@ -1,0 +1,25 @@
+{
+  "name": "Netflix Dark",
+  "dataColors": ["#E50914", "#B3B3B3", "#831010", "#F5F5F1", "#FF6B70", "#6E6E6E"],
+  "background": "#1F1F1F",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#E50914",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#FFFFFF" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#D9D9D9" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#FFFFFF" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#1F1F1F" } }, "transparency": 0 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#141414" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    }
+  }
+}
