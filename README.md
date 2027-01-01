@@ -19,6 +19,10 @@ A (hypothetical) content strategy team needs a clear view of the catalogue: its 
 
 Figures use the cleaned data (8,803 titles). Additions run to 25 September 2021.
 
+## Demo
+
+https://github.com/user-attachments/assets/05068d0f-674e-4a3b-93ec-308f0674c911
+
 ## Dashboard
 - **Content Overview:** six KPIs, type mix, additions and releases by year, top countries, genres and ratings.
 - **Content Deep Dive:** country mix, directors, actors, movie duration, TV seasons, audience ratings and genre trend.
